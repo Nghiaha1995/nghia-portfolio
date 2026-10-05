@@ -547,7 +547,7 @@ const projects = [
     ["WordPress", "PHP", "MySQL"],
     "WordPress",
     [],
-    "http://avidlearner-v1.infinityfreeapp.com/",
+    "nostalgic-ladybug.localsite.io",
     "February 2026",
   ],
   [
@@ -557,7 +557,7 @@ const projects = [
     ["WordPress", "PHP", "MySQL"],
     "WordPress",
     [],
-    "http://avidlearner-v2.infinityfreeapp.com/",
+    "roasted-yam.localsite.io",
     "March 2026",
   ],
   [
